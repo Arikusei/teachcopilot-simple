@@ -1,0 +1,76 @@
+{
+  "tasks": [
+    {
+      "task_id": "div-408-4",
+      "topic_id": "math.g4.numbers.division_by_1_2_digit",
+      "grade": "4",
+      "content": "Раздели 408 на 4 столбиком.",
+      "answer": "408 : 4 = 102. После 4 сотен в частном записываем 1, затем обязательно записываем 0 десятков.",
+      "difficulty": "easy",
+      "tags": ["деление", "столбик", "ноль в частном"]
+    },
+    {
+      "task_id": "division-check",
+      "topic_id": "math.g4.numbers.division_by_1_2_digit",
+      "grade": "4",
+      "content": "Как проверить деление с остатком?",
+      "answer": "Умножь частное на делитель и прибавь остаток: получится делимое.",
+      "difficulty": "easy",
+      "tags": ["деление", "проверка", "остаток"]
+    },
+    {
+      "task_id": "div-560-5",
+      "topic_id": "math.g4.numbers.division_by_1_2_digit",
+      "grade": "4",
+      "content": "Раздели 560 на 5 столбиком. Не потеряй ноль в частном.",
+      "answer": "560 : 5 = 112.",
+      "difficulty": "easy",
+      "tags": ["деление", "столбик", "ноль в частном"]
+    },
+    {
+      "task_id": "div-735-7-check",
+      "topic_id": "math.g4.numbers.division_by_1_2_digit",
+      "grade": "4",
+      "content": "Раздели 735 на 7 и проверь умножением.",
+      "answer": "735 : 7 = 105. Проверка: 105 × 7 = 735.",
+      "difficulty": "medium",
+      "tags": ["деление", "проверка"]
+    },
+    {
+      "task_id": "div-remainder-47-5",
+      "topic_id": "math.g4.numbers.division_by_1_2_digit",
+      "grade": "4",
+      "content": "Раздели 47 на 5 с остатком. Запиши частное и остаток.",
+      "answer": "47 = 5 × 9 + 2. Частное 9, остаток 2.",
+      "difficulty": "medium",
+      "tags": ["деление", "остаток"]
+    },
+    {
+      "task_id": "seg-ab-length",
+      "topic_id": "math.g3.geometry.point_line_ray_segment",
+      "grade": "3",
+      "content": "Нарисуй отрезок AB длиной 6 см. Отметь середину M.",
+      "answer": "Отрезок AB = 6 см, точка M — середина, AM = MB = 3 см.",
+      "difficulty": "easy",
+      "tags": ["отрезок", "середина", "длина"]
+    },
+    {
+      "task_id": "ray-vs-segment",
+      "topic_id": "math.g3.geometry.point_line_ray_segment",
+      "grade": "3",
+      "content": "Чем луч отличается от отрезка? Приведи один пример из жизни.",
+      "answer": "У луча есть начало и нет конца; у отрезка два конца и конечная длина.",
+      "difficulty": "easy",
+      "tags": ["луч", "отрезок", "сравнение"]
+    },
+    {
+      "task_id": "broken-line-4",
+      "topic_id": "math.g3.geometry.point_line_ray_segment",
+      "grade": "3",
+      "content": "Нарисуй ломаную из 4 звеньев. Посчитай число вершин.",
+      "answer": "Ломаная из 4 отрезков-звеньев имеет 5 вершин.",
+      "difficulty": "medium",
+      "tags": ["ломаная", "звенья", "вершины"]
+    }
+  ]
+}
