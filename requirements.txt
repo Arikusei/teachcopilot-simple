@@ -4,3 +4,4 @@ pydantic
 requests
 psycopg2-binary
 langgraph
+streamlit

@@ -1,4 +1,6 @@
 .venv/
+data/memory/*.json
+data/journal/*.json
 __pycache__/
 .ruff_cache/
 .env
